@@ -1,0 +1,14 @@
+{
+  "scene": "meeting",
+  "confidence": 1,
+  "probabilities": {
+    "brainstorm": 0,
+    "general": 0,
+    "interview": 0,
+    "lecture": 0,
+    "meeting": 1,
+    "memo": 0,
+    "podcast": 0
+  },
+  "model": "~typesafe/jev-latest"
+}

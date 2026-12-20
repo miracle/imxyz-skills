@@ -1,0 +1,24 @@
+{
+  "by_speaker": {
+    "说话人 1": {
+      "segments": 12,
+      "chars": 224,
+      "seconds": 40.4,
+      "questions": 6,
+      "fillers": {},
+      "share": 0.398
+    },
+    "说话人 2": {
+      "segments": 11,
+      "chars": 339,
+      "seconds": 63.4,
+      "questions": 1,
+      "fillers": {
+        "就是": 1,
+        "那个": 1
+      },
+      "share": 0.602
+    }
+  },
+  "note": "share 按字数计；questions 为问号个数；fillers 为常见口头禅出现次数"
+}

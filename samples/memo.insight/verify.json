@@ -1,0 +1,132 @@
+{
+  "ok": true,
+  "stats": {
+    "refs": 15,
+    "quotes_ok": 10,
+    "refs_only": 0,
+    "paraphrases_supported": 3,
+    "paraphrases_unsupported": 0,
+    "actions_ok": 2,
+    "failed": 0,
+    "issues": 0
+  },
+  "failed": [],
+  "issues": [],
+  "checks": [
+    {
+      "file": "summary.md",
+      "line": 7,
+      "ref": "[[S1-2]]",
+      "quote": "老板说整体思路没问题",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 8,
+      "ref": "[[S1-2]]",
+      "quote": "前后改了5版",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 9,
+      "ref": "[[S1-7]]",
+      "status": "supported",
+      "refs": [
+        7
+      ],
+      "claim": "今天和同事聊到一个关于周报的想法",
+      "support": 1
+    },
+    {
+      "file": "summary.md",
+      "line": 12,
+      "ref": "[[S1-7]]",
+      "quote": "好像挺省事的",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 15,
+      "ref": "[[S1-2]]",
+      "quote": "我其实有点累",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 16,
+      "ref": "[[S1-5]]",
+      "quote": "早上起来没精神",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 19,
+      "ref": "[[S1-3]]",
+      "status": "supported",
+      "refs": [
+        3
+      ],
+      "claim": "给房东打电话，说热水器坏了的事（时间：“明天上午”；“已经拖了三天了”",
+      "support": 1
+    },
+    {
+      "file": "summary.md",
+      "line": 20,
+      "ref": "[[S1-4]]",
+      "status": "supported",
+      "refs": [
+        4
+      ],
+      "claim": "订妈妈的生日蛋糕（时间：“周五之前”；周六是妈妈生日",
+      "support": 0.99
+    },
+    {
+      "file": "summary.md",
+      "line": 23,
+      "ref": "[[S1-6]]",
+      "quote": "不过也不一定，先想想吧",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 24,
+      "ref": "[[S1-7]]",
+      "quote": "有空可以研究一下",
+      "status": "ok"
+    },
+    {
+      "file": "insights/actions.md",
+      "line": 5,
+      "ref": "[[S1-3]]",
+      "quote": "明天上午一定要给房东打电话说一下热水器坏了的事",
+      "status": "ok"
+    },
+    {
+      "file": "insights/actions.md",
+      "line": 6,
+      "ref": "[[S1-4]]",
+      "quote": "还有周六是妈妈生日，蛋糕就在周五之前定好",
+      "status": "ok"
+    },
+    {
+      "file": "insights/actions.md",
+      "line": 8,
+      "ref": "[[S1-1]]",
+      "quote": "今天是周四",
+      "status": "ok"
+    },
+    {
+      "file": "actions.json",
+      "item": 1,
+      "ref": "S1-3",
+      "status": "ok"
+    },
+    {
+      "file": "actions.json",
+      "item": 2,
+      "ref": "S1-4",
+      "status": "ok"
+    }
+  ]
+}

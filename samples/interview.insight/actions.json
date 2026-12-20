@@ -1,0 +1,7 @@
+{
+  "reference_time": "2026-12-20T11:14:02+08:00",
+  "items": [
+    {"title": "给店主打电话并发送界面截图", "owner": "说话人 1", "owner_side": "self", "commitment": "explicit", "evidence": "好，那我下周二下午给您打电话，顺便把见面截图发您看看", "ref": "S1-23", "raw_time": "下周二下午", "date": null, "time": null},
+    {"title": "测试版上线后邀请店主试用两周", "owner": "说话人 1", "owner_side": "both", "commitment": "agreed", "evidence": "我们下个月会有一个测试版，到时候能不能请您先试用两周？", "ref": "S1-19", "raw_time": "下个月", "date": null, "time": null}
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "ok": true,
+  "stats": {
+    "refs": 49,
+    "quotes_ok": 16,
+    "refs_only": 3,
+    "paraphrases_supported": 25,
+    "paraphrases_unsupported": 0,
+    "actions_ok": 5,
+    "failed": 0,
+    "issues": 0
+  },
+  "failed": [],
+  "issues": [],
+  "checks": [
+    {
+      "file": "summary.md",
+      "line": 4,
+      "ref": "[[S1-5]]",
+      "quote": "数据丢失这个必须在发布前修掉",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 9,
+      "ref": "[[S1-3]]",
+      "quote": "发布日期还是定在下个月15号不变",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 12,
+      "ref": "[[S1-4]]",
+      "quote": "其中一个会导致数据丢失比较严重",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 13,
+      "ref": "[[S1-6]]",
+      "quote": "我周三之前修好，修完马上交给测试",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 14,
+      "ref": "[[S1-7]]",
+      "quote": "周四安排回归测试，周五给大家结论",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 17,
+      "ref": "[[S1-8]]",
+      "status": "supported",
+      "refs": [
+        8
+      ],
+      "claim": "提议把月费从 12 块涨到 15 块",
+      "support": 0.99
+    },
+    {
+      "file": "summary.md",
+      "line": 18,
+      "ref": "[[S1-9]]",
+      "quote": "上个月的用户调研里很多人说价格已经偏高了",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 19,
+      "ref": "[[S1-10]]",
+      "quote": "要先给老用户保留原价一年",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 20,
+      "ref": "[[S1-11]]",
+      "quote": "这个今天先不定，分歧比较大",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 23,
+      "ref": "[[S1-14]]",
+      "quote": "这次还没人认领",
+      "status": "ok"
+    },
+    {
+      "file": "summary.md",
+      "line": 23,
+      "ref": "[[S1-15]]",
+      "status": "supported",
+      "refs": [
+        15
+      ],
+      "claim": "会上有人表示先去和市场部沟通排期",
+      "support": 0.99
+    },
+    {
+      "file": "summary.md",
+      "line": 26,
+      "ref": "[[S1-3]]",
+      "status": "supported",
+      "refs": [
+        3
+      ],
+      "claim": "发布日期维持下个月 15 号",
+      "support": 1
+    },
+    {
+      "file": "summary.md",
+      "line": 27,
+      "ref": "[[S1-5]]",
+      "status": "supported",
+      "refs": [
+        5
+      ],
+      "claim": "导出报表的数据丢失问题必须在发布前修复",
+      "support": 0.96
+    },
+    {
+      "file": "summary.md",
+      "line": 30,
+      "ref": "[[S1-9]]",
+      "status": "supported",
+      "refs": [
+        9
+      ],
+      "claim": "会员是否涨价：一方担心用户流失",
+      "support": 0.99
+    },
+    {
+      "file": "summary.md",
+      "line": 30,
+      "ref": "[[S1-10]]",
+      "status": "supported",
+      "refs": [
+        10
+      ],
+      "claim": "一方主张涨价但给老用户保留原价一年",
+      "support": 0.99
+    },
+    {
+      "file": "summary.md",
+      "line": 30,
+      "ref": "[[S1-11]]",
+      "status": "supported",
+      "refs": [
+        11
+      ],
+      "claim": "会上没有结论，等一位名字识别为“安诺”的同事带付费转化数据回来再一起看",
+      "support": 0.96
+    },
+    {
+      "file": "summary.md",
+      "line": 33,
+      "ref": "[[S1-6]]",
+      "status": "supported",
+      "refs": [
+        6
+      ],
+      "claim": "修复导出时的编码问题，修完交给测试（负责人：小林；时间：“周三之前”",
+      "support": 0.93
+    },
+    {
+      "file": "summary.md",
+      "line": 34,
+      "ref": "[[S1-7]]",
+      "status": "supported",
+      "refs": [
+        7
+      ],
+      "claim": "回归测试，并在周五给出结论（负责人：说话人 2；时间：“周四”“周五”",
+      "support": 0.99
+    },
+    {
+      "file": "summary.md",
+      "line": 35,
+      "ref": "[[S1-12]]",
+      "status": "supported",
+      "refs": [
+        12
+      ],
+      "claim": "整理定价相关的数据需求发到群里（负责人：说话人 1 中的一位，未明确；时间：“明天下午3点前”",
+      "support": 0.78
+    },
+    {
+      "file": "summary.md",
+      "line": 36,
+      "ref": "[[S1-15]]",
+      "status": "supported",
+      "refs": [
+        15
+      ],
+      "claim": "与市场部沟通应用商店截图和文案的排期（负责人：说话人 1 中的一位，未明确；时间：“这周”",
+      "support": 0.91
+    },
+    {
+      "file": "summary.md",
+      "line": 39,
+      "ref": "[[S1-11]]",
+      "status": "supported",
+      "refs": [
+        11
+      ],
+      "claim": "会员定价方案，待付费转化数据到位后再议",
+      "support": 0.98
+    },
+    {
+      "file": "insights/actions.md",
+      "line": 5,
+      "ref": "[[S1-6]]",
+      "quote": "我周三之前修好，修完马上交给测试",
+      "status": "ok"
+    },
+    {
+      "file": "insights/actions.md",
+      "line": 6,
+      "ref": "[[S1-7]]",
+      "quote": "好，那我周四安排回归测试，周五给大家结论",
+      "status": "ok"
+    },
+    {
+      "file": "insights/actions.md",
+      "line": 7,
+      "ref": "[[S1-12]]",
+      "quote": "明天下午3点前发到群里",
+      "status": "ok"
+    },
+    {
+      "file": "insights/actions.md",
+      "line": 8,
+      "ref": "[[S1-15]]",
+      "quote": "那我先去跟市场部沟通，看他们这周能不能排上",
+      "status": "ok"
+    },
+    {
+      "file": "insights/actions.md",
+      "line": 14,
+      "ref": "[[S1-11]]",
+      "quote": "等他回来再一起看",
+      "status": "ok"
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 2,
+      "ref": "[[S1-3]]",
+      "status": "supported",
+      "refs": [
+        3
+      ],
+      "claim": "2.0 仍按下个月 15 号发布",
+      "support": 0.99
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 2,
+      "ref": "[[S1-5]]",
+      "status": "supported",
+      "refs": [
+        5
+      ],
+      "claim": "导出报表的数据丢失问题要在发布前修掉",
+      "support": 0.95
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 2,
+      "ref": "[[S1-6]]",
+      "status": "supported",
+      "refs": [
+        6
+      ],
+      "claim": "小林承诺周三前修好",
+      "support": 0.99
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 5,
+      "ref": "[[S1-5]]",
+      "quote": "必须在发布前修掉",
+      "status": "ok"
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 5,
+      "ref": "[[S1-6]]",
+      "status": "supported",
+      "refs": [
+        6
+      ],
+      "claim": "修复周三前完成",
+      "support": 0.99
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 5,
+      "ref": "[[S1-7]]",
+      "status": "supported",
+      "refs": [
+        7
+      ],
+      "claim": "周四回归测试，周五出结论",
+      "support": 0.99
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 6,
+      "ref": "[[S1-8]]",
+      "status": "supported",
+      "refs": [
+        8
+      ],
+      "claim": "提议月费从 12 块涨到 15 块",
+      "support": 0.99
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 6,
+      "ref": "[[S1-9]]",
+      "status": "supported",
+      "refs": [
+        9
+      ],
+      "claim": "有分歧：担心流失",
+      "support": 0.95
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 6,
+      "ref": "[[S1-10]]",
+      "status": "supported",
+      "refs": [
+        10
+      ],
+      "claim": "或给老用户保留原价一年",
+      "support": 0.83
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 7,
+      "ref": "[[S1-14]]",
+      "quote": "这次还没人认领",
+      "status": "ok"
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 12,
+      "ref": "[[S1-3]]",
+      "status": "ref_only",
+      "refs": [
+        3
+      ],
+      "claim": ""
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 13,
+      "ref": "[[S1-4]]",
+      "status": "ref_only",
+      "refs": [
+        4
+      ],
+      "claim": ""
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 14,
+      "ref": "[[S1-8]]",
+      "status": "ref_only",
+      "refs": [
+        8
+      ],
+      "claim": ""
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 17,
+      "ref": "[[S1-9]]",
+      "status": "supported",
+      "refs": [
+        9
+      ],
+      "claim": "会员是否涨价：会上提到的选项有维持现价",
+      "support": 0.57
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 17,
+      "ref": "[[S1-10]]",
+      "status": "supported",
+      "refs": [
+        10
+      ],
+      "claim": "以及涨价同时给老用户保留原价一年",
+      "support": 0.96
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 20,
+      "ref": "[[S1-5]]",
+      "status": "supported",
+      "refs": [
+        5
+      ],
+      "claim": "数据丢失问题必须在发布前修掉",
+      "support": 1
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 20,
+      "ref": "[[S1-3]]",
+      "status": "supported",
+      "refs": [
+        3
+      ],
+      "claim": "发布日期又不变",
+      "support": 0.89
+    },
+    {
+      "file": "insights/brief.md",
+      "line": 22,
+      "ref": "[[S1-14]]",
+      "status": "supported",
+      "refs": [
+        14
+      ],
+      "claim": "应用商店截图和文案这次没人认领",
+      "support": 0.99
+    },
+    {
+      "file": "actions.json",
+      "item": 1,
+      "ref": "S1-6",
+      "status": "ok"
+    },
+    {
+      "file": "actions.json",
+      "item": 2,
+      "ref": "S1-7",
+      "status": "ok"
+    },
+    {
+      "file": "actions.json",
+      "item": 3,
+      "ref": "S1-12",
+      "status": "ok"
+    },
+    {
+      "file": "actions.json",
+      "item": 4,
+      "ref": "S1-15",
+      "status": "ok"
+    },
+    {
+      "file": "actions.json",
+      "item": 5,
+      "ref": "S1-11",
+      "status": "ok"
+    }
+  ]
+}

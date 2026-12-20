@@ -1,0 +1,29 @@
+# 密钥和本地配置
+.env
+.env.*
+!.env.example
+
+# 音频和处理产物
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+*.insight/
+# 合成样本：录音和挑过的产出进仓库；完整音频、含签名地址的原始返回、含本机路径的 source.json 不进
+!samples/*.m4a
+!samples/*.insight/
+samples/*.insight/audio.wav
+samples/*.insight/asr_raw.json
+samples/*.insight/source.json
+
+# 本地模型和缓存
+models/
+.cache/
+__pycache__/
+*.pyc
+.venv/
+
+# 系统文件
+.DS_Store

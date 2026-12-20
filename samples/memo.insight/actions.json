@@ -1,0 +1,7 @@
+{
+  "reference_time": "2026-12-20T11:13:24+08:00",
+  "items": [
+    {"title": "给房东打电话说热水器坏了", "owner": "我", "owner_side": "self", "commitment": "explicit", "evidence": "明天上午一定要给房东打电话说一下热水器坏了的事", "ref": "S1-3", "raw_time": "明天上午", "date": null, "time": null},
+    {"title": "订妈妈的生日蛋糕", "owner": "我", "owner_side": "self", "commitment": "explicit", "evidence": "蛋糕就在周五之前定好", "ref": "S1-4", "raw_time": "周五之前", "date": null, "time": null}
+  ]
+}

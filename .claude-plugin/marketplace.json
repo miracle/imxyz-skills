@@ -1,0 +1,21 @@
+{
+  "name": "imxyz-skills",
+  "owner": {
+    "name": "Miracle"
+  },
+  "metadata": {
+    "description": "Open-source agent skills for everyday knowledge work",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "imxyz-skills",
+      "description": "Audio summaries with verified quotes, and more skills to come",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/imxyz-audio-insight"
+      ]
+    }
+  ]
+}

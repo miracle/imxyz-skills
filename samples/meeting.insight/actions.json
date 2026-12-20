@@ -1,0 +1,10 @@
+{
+  "reference_time": "2026-12-20T11:14:15+08:00",
+  "items": [
+    {"title": "修复导出报表的数据丢失问题", "owner": "小林", "owner_side": "other", "commitment": "explicit", "evidence": "我周三之前修好，修完马上交给测试", "ref": "S1-6", "raw_time": "周三之前", "date": null, "time": null},
+    {"title": "安排回归测试并给出结论", "owner": "说话人 2", "owner_side": "other", "commitment": "explicit", "evidence": "好，那我周四安排回归测试，周五给大家结论", "ref": "S1-7", "raw_time": "周四", "date": null, "time": null},
+    {"title": "整理定价相关的数据需求发到群里", "owner": "说话人 1", "owner_side": "unknown", "commitment": "explicit", "evidence": "明天下午3点前发到群里", "ref": "S1-12", "raw_time": "明天下午3点前", "date": null, "time": "15:00"},
+    {"title": "与市场部沟通应用商店截图和文案排期", "owner": "说话人 1", "owner_side": "unknown", "commitment": "explicit", "evidence": "那我先去跟市场部沟通，看他们这周能不能排上", "ref": "S1-15", "raw_time": "这周", "date": null, "time": null},
+    {"title": "带付费转化数据重新讨论会员定价", "owner": null, "owner_side": "unknown", "commitment": "agreed", "evidence": "等他回来再一起看", "ref": "S1-11", "raw_time": null, "date": null, "time": null}
+  ]
+}

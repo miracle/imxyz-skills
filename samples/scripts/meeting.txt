@@ -1,0 +1,13 @@
+Eddy (Chinese (China mainland))|好，人到齐了，我们开始。今天主要对一下记账应用二点零版本的发布计划。我是这次的项目负责人老周，先说结论，发布日期还是定在下个月十五号，不变。
+Tingting|老周，我这边先同步一下测试进度。核心功能已经测完了，但是导出报表那块还有三个问题没修，其中一个会导致数据丢失，比较严重。
+Eddy (Chinese (China mainland))|数据丢失这个必须在发布前修掉。小林，这个问题你那边多久能搞定？
+Reed (Chinese (China mainland))|我是小林。我看过了，是导出的时候编码处理有问题，我周三之前修好，修完马上交给测试。
+Tingting|好，那我周四安排回归测试，周五给大家结论。
+Eddy (Chinese (China mainland))|行。第二件事是新的会员定价。我想把月费从十二块涨到十五块，大家怎么看？
+Tingting|我不太同意现在涨价。上个月的用户调研里，很多人说价格已经偏高了，这时候涨价，流失可能会比较多。
+Reed (Chinese (China mainland))|我倒觉得可以涨，但要先给老用户保留原价一年，这样阻力会小一些。
+Eddy (Chinese (China mainland))|这个今天先不定，分歧比较大。安娜不在，她手上有付费转化的数据，等她回来再一起看。
+Reed (Chinese (China mainland))|那我把定价相关的数据需求整理一下，明天下午三点前发到群里。
+Eddy (Chinese (China mainland))|好。最后一件事，应用商店的截图和文案谁来负责？
+Tingting|上次是市场那边做的，这次还没人认领。
+Eddy (Chinese (China mainland))|那我先去跟市场部沟通，看他们这周能不能排上。其他人还有问题吗？没有的话今天就到这里。
